@@ -1,24 +1,8 @@
-# Flutter / Dart
-build/
+﻿.build/
 .dart_tool/
-.metadata
 .packages
-pubspec_overrides.yaml
-
-# IDE files
 .idea/
 .vscode/
-
-# Logs & temp
-*.log
-*.txt
-tmp*
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# APK / binaries
-*.apk
-*.aab
-*.ipa
+android/.gradle/
+android/app/build/
+build/
