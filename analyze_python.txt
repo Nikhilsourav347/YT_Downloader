@@ -1,0 +1,24 @@
+Analyzing lib...
+
+  error - pages\download_page.dart:420:29 - The getter 'formattedSize' isn't defined for the type 'StreamOption'. Try importing the library that defines 'formattedSize', correcting the name to the name of an existing getter, or defining a getter or field named 'formattedSize'. - undefined_getter
+  error - providers\download_provider.dart:23:3 - Undefined class 'VideoInfo'. Try changing the name to the name of an existing class, or creating a class with the name 'VideoInfo'. - undefined_class
+  error - providers\download_provider.dart:33:3 - Undefined class 'VideoInfo'. Try changing the name to the name of an existing class, or creating a class with the name 'VideoInfo'. - undefined_class
+  error - providers\download_provider.dart:127:20 - The method 'VideoInfo' isn't defined for the type 'DownloadProvider'. Try correcting the name to the name of an existing method, or defining a method named 'VideoInfo'. - undefined_method
+  error - providers\download_provider.dart:198:16 - The name 'fetchVideoInfo' is already defined. Try renaming one of the declarations. - duplicate_definition
+           - The first definition of this name at providers\download_provider.dart:79:16.
+  error - providers\download_provider.dart:232:20 - The method 'VideoInfo' isn't defined for the type 'DownloadProvider'. Try correcting the name to the name of an existing method, or defining a method named 'VideoInfo'. - undefined_method
+warning - providers\download_provider.dart:198:16 - The method doesn't override an inherited method. Try updating this class to match the superclass, or removing the override annotation. - override_on_non_overriding_member
+warning - providers\download_provider.dart:267:13 - The value of the local variable 'taskId' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - providers\download_provider.dart:316:13 - The value of the local variable 'sanitizedTitle' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - providers\download_provider.dart:317:13 - The value of the local variable 'extension' isn't used. Try removing the variable or using it. - unused_local_variable
+   info - models\download_task.dart:52:21 - Use interpolation to compose strings and values. Try using string interpolation to build the composite string. - prefer_interpolation_to_compose_strings
+   info - pages\download_page.dart:242:35 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - pages\download_page.dart:298:43 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - pages\download_page.dart:298:47 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - pages\download_page.dart:464:41 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - pages\download_page.dart:464:45 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - pages\settings_page.dart:236:9 - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - pages\settings_page.dart:237:9 - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - providers\download_provider.dart:438:17 - Empty catch block. Try adding statements to the block, adding a comment to the block, or removing the 'catch' clause. - empty_catches
+
+19 issues found.
